@@ -12,5 +12,8 @@ The code will be maintained and extended in this repository.
 
 For any questions or requests contact noam.kaplan2@gmail.com.
 
+**Contents:**
+
 [[Usage tips]]
+
 
