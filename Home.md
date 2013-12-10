@@ -1,8 +1,8 @@
-# Welcome to the DNA Triangulation wiki.
+### Welcome to the DNA Triangulation wiki.
 
 This code has been published as part of the paper:
 
-High-throughput genome scaffolding from in vivo DNA interaction frequency<br>
+**High-throughput genome scaffolding from in vivo DNA interaction frequency<br>**
 Noam Kaplan and Job Dekker<br>
 _Nature Biotechnology_ 31, 1143–1147 (2013)<br>
 doi:10.1038/nbt.2768<br>
