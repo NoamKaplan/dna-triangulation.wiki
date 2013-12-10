@@ -2,7 +2,7 @@
 
 **Contents:**
 
-[[Usage tips]]
+1. **[[Usage tips]]**
 
 This code has been published as part of the paper:
 
