@@ -1,5 +1,9 @@
 ### Welcome to the DNA Triangulation wiki.
 
+**Contents:**
+
+[[Usage tips]]
+
 This code has been published as part of the paper:
 
 **High-throughput genome scaffolding from in vivo DNA interaction frequency<br>**
@@ -11,9 +15,4 @@ http://www.nature.com/nbt/journal/v31/n12/full/nbt.2768.html<br>
 The code will be maintained and extended in this repository.
 
 For any questions or requests contact noam.kaplan2@gmail.com.
-
-**Contents:**
-
-[[Usage tips]]
-
 
