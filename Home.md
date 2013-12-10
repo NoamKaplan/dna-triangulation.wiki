@@ -8,7 +8,9 @@ _Nature Biotechnology_ 31, 1143–1147 (2013)<br>
 doi:10.1038/nbt.2768<br>
 http://www.nature.com/nbt/journal/v31/n12/full/nbt.2768.html<br>
 
+The code will be maintained and extended in this repository.
 
+For any questions or requests contact noam.kaplan2@gmail.com.
 
 
 
