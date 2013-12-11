@@ -3,6 +3,7 @@
 **Contents:**
 
 1. **[[Usage tips]]**
+2. **[[FAQ]]**
 
 This code has been published as part of the paper:
 
