@@ -4,6 +4,7 @@
 
 1. **[[Usage tips]]**
 2. **[[FAQ]]**
+3. **[[News]]**
 
 This code has been published as part of the paper:
 
