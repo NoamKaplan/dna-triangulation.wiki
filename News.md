@@ -1,2 +1,1 @@
-
-**11 Dec 2013:** There seemed to be issues with how triangulation.py interfaced with the L-BFGS-B. Should be fine now.
+**11 Dec 2013:** There seemed to be issues with how `triangulation.py` interfaced with the L-BFGS-B algorithm. I have reverted from using `sp.optimize.minimize()` to `sp.optimize.fmin_l_bfgs_b()`.
