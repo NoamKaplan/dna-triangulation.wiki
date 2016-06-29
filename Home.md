@@ -2,9 +2,10 @@
 
 **Contents:**
 
-1. **[[Usage tips]]**
-2. **[[FAQ]]**
-3. **[[News]]**
+1. **[[Workflow]]**
+2. **[[Usage tips]]**
+3. **[[FAQ]]**
+4. **[[News]]**
 
 This code has been published as part of the paper:
 
