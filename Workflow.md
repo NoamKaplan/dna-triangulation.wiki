@@ -2,7 +2,7 @@ Note that this software was developed mainly as a proof-of-concept, not as a pol
 
 There are 4 main programs: augmentation_chr_pred.py and augmentation_locus_pred.py can be used to predict the approximate genomic location of a contig in a pre-existing scaffold (we call this "genome augmentation"). karyotype.py and scaffold_chr.py can be used to construct approximate scaffolds given a set of contigs (we call this "de novo scaffolding"). Note that we use the term "contig" loosely in the sense that it is applicable also to scaffolds.
 
-*De novo scaffolding*
+**De novo scaffolding**
 
 - The first step is to assemble an initial set of contigs or scaffolds using any available assembly software.
 - Next, one must map the Hi-C data to the contigs using any available Hi-C mapping/correction pipeline.
